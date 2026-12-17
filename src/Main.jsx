@@ -37,7 +37,7 @@ const Main = () => {
         </div>
         <div className="flex1">
         <a href="mailto:tarunnagle04@gmail.com"><button className='buttonc'>E-Mail Me</button></a>
-        <button onClick={() => window.open("https://drive.google.com/file/d/1zeb2B3wRQYn5XW0NGWG43vvdaJCCS2vh/view?usp=sharing", "_blank")} className='buttonb'>Resume</button>
+        <button onClick={() => window.open("https://drive.google.com/file/d/19GC1csGKJqiYBq8Irn3N3lQy_afY3DuV/view?usp=sharing", "_blank")} className='buttonb'>Resume</button>
         </div>
       </div>
       <div className="right_main">
